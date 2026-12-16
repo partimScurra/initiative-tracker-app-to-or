@@ -1,0 +1,14 @@
+{
+  "name": "Initiative Tracker App",
+  "version": "1.0.0",
+  "manifest_version": 1,
+  "description": "Embeds the initiative-tracker.app shared view.",
+  "icon": "https://initiative-tracker.app/favicon.ico",
+  "action": {
+    "title": "Initiative Tracker",
+    "icon": "https://initiative-tracker.app/favicon.ico",
+    "popover": "https://initiative-tracker.app/view/pure-wizard-416",
+    "width": 400,
+    "height": 600
+  }
+}
